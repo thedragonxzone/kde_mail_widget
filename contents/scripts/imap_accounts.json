@@ -1,0 +1,18 @@
+{
+  "accounts": [
+    {
+      "name": "Gmail",
+      "server": "imap.gmail.com",
+      "port": 993,
+      "username": "radoslawdragon@gmail.com",
+      "password": "vlfxpyyvojyxguse"
+    },
+    {
+      "name": "r.dragon@mf.me",
+      "server": "imap.mailfence.com",
+      "port": 993,
+      "username": "r.dragon@mailfence.com",
+      "password": "#,(>RvF$sss,u$rY,,!5,dKs]w+n"
+    }
+  ]
+}

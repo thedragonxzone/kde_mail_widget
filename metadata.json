@@ -1,0 +1,28 @@
+{
+  "KPackageStructure": "Plasma/Applet",
+
+  "KPlugin": {
+    "Id": "kde_mail_widget",
+    "Name": "KDE Mail Sprawdzanie",
+    "Description": "Sprawdzanie poczty",
+    "Version": "1.0",
+    "Category": "Utilities",
+    "License": "GPL-2.0+",
+
+    "Authors": [
+      {
+        "Name": "Radek"
+      }
+    ],
+
+    "Icon": "internet-mail"
+  },
+
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-API-Minimum-Version": "6.0",
+
+  "X-Plasma-MainScript": "ui/main.qml",
+
+  "X-Plasma-NotificationArea": "true",
+  "X-Plasma-NotificationAreaCategory": "ApplicationStatus"
+}
